@@ -17,11 +17,11 @@ export default function Error({
           <AlertTriangle className="w-8 h-8 text-red-400" />
         </div>
         
-        <h2 className="text-2xl font-bold text-text-primary mb-4">
+        <h2 className="text-2xl font-bold text-white mb-4">
           Something went wrong!
         </h2>
         
-        <p className="text-text-secondary mb-6">
+        <p className="text-gray-400 mb-6">
           We encountered an error while loading Artisan Flow. Please try again.
         </p>
         
@@ -40,7 +40,7 @@ export default function Error({
         </div>
         
         {error.digest && (
-          <p className="text-xs text-text-secondary mt-4">
+          <p className="text-xs text-gray-400 mt-4">
             Error ID: {error.digest}
           </p>
         )}

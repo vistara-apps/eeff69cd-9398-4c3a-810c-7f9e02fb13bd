@@ -82,7 +82,7 @@ const ModalTitle = forwardRef<HTMLHeadingElement, HTMLAttributes<HTMLHeadingElem
   ({ className, ...props }, ref) => (
     <h2
       ref={ref}
-      className={cn('text-xl font-semibold text-text-primary', className)}
+      className={cn('text-xl font-semibold text-white', className)}
       {...props}
     />
   )

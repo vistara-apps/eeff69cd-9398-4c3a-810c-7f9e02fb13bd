@@ -40,7 +40,7 @@ export default function HomePage() {
             <h1 className="text-5xl md:text-7xl font-extrabold mb-6 gradient-text text-shadow">
               Artisan Flow
             </h1>
-            <p className="text-xl md:text-2xl text-text-secondary mb-8 leading-relaxed">
+            <p className="text-xl md:text-2xl text-gray-400 mb-8 leading-relaxed">
               Monetize your AI creations and own your art's journey. 
               <br />
               Create, sell, and collect AI-generated art and music on Base.
@@ -64,8 +64,8 @@ export default function HomePage() {
                 <div className="w-12 h-12 bg-gradient-to-br from-accent to-orange-500 rounded-lg flex items-center justify-center mx-auto mb-4">
                   <Palette className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-lg font-semibold text-text-primary mb-2">AI Art Generation</h3>
-                <p className="text-text-secondary text-sm">
+                <h3 className="text-lg font-semibold text-white mb-2">AI Art Generation</h3>
+                <p className="text-gray-400 text-sm">
                   Create stunning artwork with integrated AI tools and upload to the marketplace
                 </p>
               </Card>
@@ -74,8 +74,8 @@ export default function HomePage() {
                 <div className="w-12 h-12 bg-gradient-to-br from-primary to-blue-500 rounded-lg flex items-center justify-center mx-auto mb-4">
                   <Music className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-lg font-semibold text-text-primary mb-2">Music Creation</h3>
-                <p className="text-text-secondary text-sm">
+                <h3 className="text-lg font-semibold text-white mb-2">Music Creation</h3>
+                <p className="text-gray-400 text-sm">
                   Compose AI-generated music and sell your unique soundscapes
                 </p>
               </Card>
@@ -84,8 +84,8 @@ export default function HomePage() {
                 <div className="w-12 h-12 bg-gradient-to-br from-green-400 to-emerald-500 rounded-lg flex items-center justify-center mx-auto mb-4">
                   <Zap className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-lg font-semibold text-text-primary mb-2">Instant Payouts</h3>
-                <p className="text-text-secondary text-sm">
+                <h3 className="text-lg font-semibold text-white mb-2">Instant Payouts</h3>
+                <p className="text-gray-400 text-sm">
                   Get paid in Vibe Coins with transparent, blockchain-verified transactions
                 </p>
               </Card>
@@ -104,19 +104,19 @@ export default function HomePage() {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
               <div>
                 <div className="text-3xl font-bold gradient-text mb-2">12.5K</div>
-                <div className="text-text-secondary">Total Creations</div>
+                <div className="text-gray-400">Total Creations</div>
               </div>
               <div>
                 <div className="text-3xl font-bold gradient-text mb-2">3.2K</div>
-                <div className="text-text-secondary">Active Creators</div>
+                <div className="text-gray-400">Active Creators</div>
               </div>
               <div>
                 <div className="text-3xl font-bold gradient-text mb-2">89K</div>
-                <div className="text-text-secondary">VIBE Coins Earned</div>
+                <div className="text-gray-400">VIBE Coins Earned</div>
               </div>
               <div>
                 <div className="text-3xl font-bold gradient-text mb-2">1.8K</div>
-                <div className="text-text-secondary">NFTs Minted</div>
+                <div className="text-gray-400">NFTs Minted</div>
               </div>
             </div>
           </Card>
@@ -150,10 +150,10 @@ export default function HomePage() {
           <TabsContent value="community">
             <Card className="p-8 text-center">
               <Users className="w-16 h-16 mx-auto mb-4 text-primary opacity-50" />
-              <h3 className="text-2xl font-bold text-text-primary mb-4">
+              <h3 className="text-2xl font-bold text-white mb-4">
                 Community Features Coming Soon
               </h3>
-              <p className="text-text-secondary mb-6">
+              <p className="text-gray-400 mb-6">
                 Connect with other creators, join discussions, and collaborate on amazing projects.
               </p>
               <Button variant="primary">
@@ -175,7 +175,7 @@ export default function HomePage() {
               <span className="text-lg font-bold gradient-text">Artisan Flow</span>
             </div>
             
-            <div className="text-text-secondary text-sm">
+            <div className="text-gray-400 text-sm">
               © 2024 Artisan Flow. Built on Base blockchain.
             </div>
           </div>
