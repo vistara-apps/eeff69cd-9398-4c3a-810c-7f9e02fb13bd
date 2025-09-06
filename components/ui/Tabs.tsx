@@ -11,17 +11,21 @@ interface TabsContextType {
 const TabsContext = createContext<TabsContextType | undefined>(undefined);
 
 export interface TabsProps extends HTMLAttributes<HTMLDivElement> {
-  defaultValue: string;
+  defaultValue?: string;
+  value?: string;
   onValueChange?: (value: string) => void;
   variant?: 'default' | 'minimal';
 }
 
 const Tabs = forwardRef<HTMLDivElement, TabsProps>(
-  ({ className, defaultValue, onValueChange, variant = 'default', children, ...props }, ref) => {
-    const [value, setValue] = useState(defaultValue);
+  ({ className, defaultValue, value: controlledValue, onValueChange, variant = 'default', children, ...props }, ref) => {
+    const [internalValue, setInternalValue] = useState(defaultValue || controlledValue || '');
+    const value = controlledValue !== undefined ? controlledValue : internalValue;
 
     const handleValueChange = (newValue: string) => {
-      setValue(newValue);
+      if (controlledValue === undefined) {
+        setInternalValue(newValue);
+      }
       onValueChange?.(newValue);
     };
 
@@ -42,7 +46,7 @@ const TabsList = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
     <div
       ref={ref}
       className={cn(
-        'inline-flex h-10 items-center justify-center rounded-lg bg-surface/50 p-1 text-text-secondary',
+        'inline-flex h-10 items-center justify-center rounded-lg bg-surface/50 p-1 text-gray-400',
         className
       )}
       {...props}
@@ -70,7 +74,7 @@ const TabsTrigger = forwardRef<HTMLButtonElement, TabsTriggerProps>(
           'inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
           isActive
             ? 'bg-primary text-white shadow-sm'
-            : 'text-text-secondary hover:text-text-primary hover:bg-white/10',
+            : 'text-gray-400 hover:text-white hover:bg-white/10',
           className
         )}
         onClick={() => context.onValueChange(value)}

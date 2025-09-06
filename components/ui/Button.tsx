@@ -17,7 +17,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       primary: 'btn-primary focus:ring-accent/50',
       secondary: 'btn-secondary focus:ring-white/50',
       outline: 'btn-outline focus:ring-primary/50',
-      ghost: 'text-text-primary hover:bg-white/10 focus:ring-white/50',
+      ghost: 'text-white hover:bg-white/10 focus:ring-white/50',
     };
 
     const sizes = {

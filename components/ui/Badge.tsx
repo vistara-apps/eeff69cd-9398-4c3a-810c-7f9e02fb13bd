@@ -11,9 +11,9 @@ const Badge = forwardRef<HTMLDivElement, BadgeProps>(
   ({ className, variant = 'default', ...props }, ref) => {
     const variants = {
       default: 'bg-primary text-white hover:bg-primary/80',
-      secondary: 'bg-surface text-text-secondary hover:bg-surface/80',
+      secondary: 'bg-surface text-gray-400 hover:bg-surface/80',
       destructive: 'bg-red-500 text-white hover:bg-red-500/80',
-      outline: 'border border-white/20 text-text-primary hover:bg-white/10',
+      outline: 'border border-white/20 text-white hover:bg-white/10',
     };
 
     return (

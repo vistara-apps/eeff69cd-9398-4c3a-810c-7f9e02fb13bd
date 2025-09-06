@@ -40,7 +40,7 @@ export function Header() {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-text-secondary hover:text-text-primary transition-colors duration-200"
+                className="text-gray-400 hover:text-white transition-colors duration-200"
               >
                 {item.name}
               </a>
@@ -93,7 +93,7 @@ export function Header() {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-text-secondary hover:text-text-primary transition-colors duration-200 px-2 py-1"
+                  className="text-gray-400 hover:text-white transition-colors duration-200 px-2 py-1"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.name}

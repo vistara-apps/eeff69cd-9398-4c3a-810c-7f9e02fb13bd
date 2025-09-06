@@ -2,9 +2,10 @@ import { NextRequest, NextResponse } from 'next/server';
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: { params: string[] } }
+  { params }: { params: Promise<{ params: string[] }> }
 ) {
-  const [dimensions, ...rest] = params.params;
+  const resolvedParams = await params;
+  const [dimensions, ...rest] = resolvedParams.params;
   const [width, height] = dimensions.split('x').map(Number);
   
   // Create a simple SVG placeholder

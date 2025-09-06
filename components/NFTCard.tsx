@@ -113,10 +113,10 @@ export function NFTCard({ creation, variant = 'sale', onPurchase }: NFTCardProps
             </AvatarFallback>
           </Avatar>
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-medium text-text-primary truncate">
+            <p className="text-sm font-medium text-white truncate">
               {creation.creator?.username || 'Anonymous'}
             </p>
-            <p className="text-xs text-text-secondary">
+            <p className="text-xs text-gray-400">
               Creator
             </p>
           </div>
@@ -124,10 +124,10 @@ export function NFTCard({ creation, variant = 'sale', onPurchase }: NFTCardProps
 
         {/* Title and Description */}
         <div className="space-y-2">
-          <h3 className="font-semibold text-text-primary group-hover:text-accent transition-colors">
+          <h3 className="font-semibold text-white group-hover:text-accent transition-colors">
             {creation.title}
           </h3>
-          <p className="text-sm text-text-secondary line-clamp-2">
+          <p className="text-sm text-gray-400 line-clamp-2">
             {truncateText(creation.description, 80)}
           </p>
         </div>
@@ -136,7 +136,7 @@ export function NFTCard({ creation, variant = 'sale', onPurchase }: NFTCardProps
       <CardFooter className="p-4 pt-0 flex items-center justify-between">
         {/* Price */}
         <div className="flex flex-col">
-          <span className="text-xs text-text-secondary">Price</span>
+          <span className="text-xs text-gray-400">Price</span>
           <span className="font-bold text-accent">
             {formatVibeCoins(creation.priceVibeCoins)} VIBE
           </span>

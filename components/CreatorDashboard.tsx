@@ -66,7 +66,7 @@ export function CreatorDashboard() {
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
           <h2 className="text-3xl font-bold gradient-text">Creator Dashboard</h2>
-          <p className="text-text-secondary mt-1">
+          <p className="text-gray-400 mt-1">
             Track your earnings, manage your creations, and grow your audience
           </p>
         </div>
@@ -87,7 +87,7 @@ export function CreatorDashboard() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Total Earnings
             </CardTitle>
             <DollarSign className="h-4 w-4 text-green-400" />
@@ -96,7 +96,7 @@ export function CreatorDashboard() {
             <div className="text-2xl font-bold text-green-400">
               {formatVibeCoins(stats.totalEarnings)} VIBE
             </div>
-            <p className="text-xs text-text-secondary">
+            <p className="text-xs text-gray-400">
               +12% from last month
             </p>
           </CardContent>
@@ -104,7 +104,7 @@ export function CreatorDashboard() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Total Sales
             </CardTitle>
             <TrendingUp className="h-4 w-4 text-accent" />
@@ -113,7 +113,7 @@ export function CreatorDashboard() {
             <div className="text-2xl font-bold text-accent">
               {stats.totalSales}
             </div>
-            <p className="text-xs text-text-secondary">
+            <p className="text-xs text-gray-400">
               +3 this week
             </p>
           </CardContent>
@@ -121,7 +121,7 @@ export function CreatorDashboard() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Total Views
             </CardTitle>
             <Eye className="h-4 w-4 text-primary" />
@@ -130,7 +130,7 @@ export function CreatorDashboard() {
             <div className="text-2xl font-bold text-primary">
               {stats.totalViews.toLocaleString()}
             </div>
-            <p className="text-xs text-text-secondary">
+            <p className="text-xs text-gray-400">
               +8% from last week
             </p>
           </CardContent>
@@ -138,7 +138,7 @@ export function CreatorDashboard() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Total Likes
             </CardTitle>
             <Heart className="h-4 w-4 text-red-400" />
@@ -147,7 +147,7 @@ export function CreatorDashboard() {
             <div className="text-2xl font-bold text-red-400">
               {stats.totalLikes}
             </div>
-            <p className="text-xs text-text-secondary">
+            <p className="text-xs text-gray-400">
               +15 this week
             </p>
           </CardContent>
@@ -155,7 +155,7 @@ export function CreatorDashboard() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Pending Payouts
             </CardTitle>
             <Calendar className="h-4 w-4 text-yellow-400" />
@@ -205,7 +205,7 @@ export function CreatorDashboard() {
             </CardHeader>
             <CardContent>
               <div className="h-64 flex items-center justify-center bg-surface/30 rounded-lg">
-                <div className="text-center text-text-secondary">
+                <div className="text-center text-gray-400">
                   <BarChart3 className="w-12 h-12 mx-auto mb-4 opacity-50" />
                   <p>Analytics chart would be displayed here</p>
                   <p className="text-sm">Integration with charting library needed</p>
@@ -228,8 +228,8 @@ export function CreatorDashboard() {
                     className="flex items-center justify-between p-4 bg-surface/30 rounded-lg"
                   >
                     <div className="flex-1">
-                      <h4 className="font-medium text-text-primary">{sale.title}</h4>
-                      <p className="text-sm text-text-secondary">
+                      <h4 className="font-medium text-white">{sale.title}</h4>
+                      <p className="text-sm text-gray-400">
                         Sold to {sale.buyer} on {new Date(sale.date).toLocaleDateString()}
                       </p>
                     </div>
@@ -258,7 +258,7 @@ export function CreatorDashboard() {
               <CardTitle>My Creations</CardTitle>
             </CardHeader>
             <CardContent>
-              <div className="text-center text-text-secondary py-8">
+              <div className="text-center text-gray-400 py-8">
                 <Upload className="w-12 h-12 mx-auto mb-4 opacity-50" />
                 <p>Your creations will appear here</p>
                 <Button variant="primary" className="mt-4">
@@ -275,7 +275,7 @@ export function CreatorDashboard() {
               <CardTitle>Payout History</CardTitle>
             </CardHeader>
             <CardContent>
-              <div className="text-center text-text-secondary py-8">
+              <div className="text-center text-gray-400 py-8">
                 <DollarSign className="w-12 h-12 mx-auto mb-4 opacity-50" />
                 <p>No payouts yet</p>
                 <p className="text-sm">Your payout history will appear here once you start earning</p>

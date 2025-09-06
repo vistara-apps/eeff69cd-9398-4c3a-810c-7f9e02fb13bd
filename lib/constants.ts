@@ -1,3 +1,5 @@
+import { Creation, WalletStats } from './types';
+
 export const VIBE_COIN_SYMBOL = 'VIBE';
 export const PLATFORM_FEE_PERCENTAGE = 2.5;
 
@@ -77,5 +79,3 @@ export const MOCK_USER_STATS: WalletStats = {
   nftsOwned: 12,
   totalEarnings: 3420,
 };
-
-import { Creation } from './types';

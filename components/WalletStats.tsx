@@ -42,7 +42,7 @@ export function WalletStats({ stats }: WalletStatsProps) {
       {statItems.map((item, index) => (
         <Card key={index} className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               {item.title}
             </CardTitle>
             <div className={`p-2 rounded-lg ${item.bgColor}`}>
@@ -54,7 +54,7 @@ export function WalletStats({ stats }: WalletStatsProps) {
               <div className={`text-2xl font-bold ${item.color}`}>
                 {item.value}
               </div>
-              <span className="text-sm text-text-secondary">
+              <span className="text-sm text-gray-400">
                 {item.suffix}
               </span>
             </div>

@@ -103,7 +103,7 @@ export function DiscoveryFeed() {
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
           <h2 className="text-3xl font-bold gradient-text">Discover Amazing Creations</h2>
-          <p className="text-text-secondary mt-1">
+          <p className="text-gray-400 mt-1">
             Explore AI-generated art and music from talented creators
           </p>
         </div>
@@ -121,7 +121,7 @@ export function DiscoveryFeed() {
         <div className="flex flex-col md:flex-row gap-4">
           {/* Search */}
           <div className="relative flex-1">
-            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-text-secondary w-4 h-4" />
+            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4" />
             <Input
               variant="search"
               placeholder="Search creations, artists, or keywords..."
@@ -157,7 +157,7 @@ export function DiscoveryFeed() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Total Creations
             </CardTitle>
             <TrendingUp className="h-4 w-4 text-accent" />
@@ -171,7 +171,7 @@ export function DiscoveryFeed() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Active Artists
             </CardTitle>
             <Heart className="h-4 w-4 text-primary" />
@@ -185,7 +185,7 @@ export function DiscoveryFeed() {
 
         <Card className="metric-card">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-text-secondary">
+            <CardTitle className="text-sm font-medium text-gray-400">
               Avg. Price
             </CardTitle>
             <Clock className="h-4 w-4 text-green-400" />
@@ -201,7 +201,7 @@ export function DiscoveryFeed() {
       {/* Results */}
       {filteredCreations.length === 0 ? (
         <Card className="p-8 text-center">
-          <div className="text-text-secondary">
+          <div className="text-gray-400">
             <Search className="w-12 h-12 mx-auto mb-4 opacity-50" />
             <h3 className="text-lg font-medium mb-2">No creations found</h3>
             <p>Try adjusting your search or filters to find what you're looking for.</p>
