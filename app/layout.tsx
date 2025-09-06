@@ -23,10 +23,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
+    <html lang="en" className="dark">
+      <body className={`${inter.className} bg-bg text-text-primary antialiased`}>
         <Providers>
-          {children}
+          <div className="min-h-screen">
+            {children}
+          </div>
         </Providers>
       </body>
     </html>
