@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-800;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-text-primary min-h-screen;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface/80 backdrop-blur-sm border border-white/10 rounded-lg shadow-card;
+  }
+
+  .gradient-border {
+    @apply relative overflow-hidden rounded-lg;
+  }
+
+  .gradient-border::before {
+    content: '';
+    @apply absolute inset-0 rounded-lg p-[1px] bg-gradient-to-r from-accent via-primary to-purple-500;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: xor;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-accent to-orange-500 text-white px-6 py-3 rounded-lg font-medium hover:from-orange-500 hover:to-accent transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply bg-surface/80 backdrop-blur-sm border border-white/20 text-text-primary px-6 py-3 rounded-lg font-medium hover:bg-white/10 transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply border border-primary/50 text-primary px-6 py-3 rounded-lg font-medium hover:bg-primary/10 hover:border-primary transition-all duration-200;
+  }
+
+  .input-field {
+    @apply bg-surface/50 border border-white/20 rounded-lg px-4 py-3 text-text-primary placeholder-text-secondary focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all duration-200;
+  }
+
+  .metric-card {
+    @apply glass-card p-6 hover:bg-white/5 transition-all duration-200 transform hover:scale-105;
+  }
+
+  .nft-card {
+    @apply glass-card overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-105;
+  }
+
+  .floating-element {
+    @apply animate-float;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent via-primary to-purple-400 bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  .glow {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px rgba(251, 146, 60, 0.3);
+  }
+}
